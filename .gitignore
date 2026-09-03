@@ -119,6 +119,10 @@ data/
 datasets/
 *.csv
 *.json
+# Repo-shared Claude Code on the web settings (installs rtk at session
+# start — see .claude/hooks/session-start.sh below). Precedent:
+# https://github.com/mikemike2655/graphify/pull/2
+!.claude/settings.json
 *.xml
 *.db
 *.sqlite
@@ -131,6 +135,9 @@ datasets/
 # Ignore local utility scripts that aren't part of the core repository.
 /scripts/
 *.sh
+# Repo-shared SessionStart hook for Claude Code on the web (installs rtk).
+!.claude/hooks/
+!.claude/hooks/*.sh
 *.bat
 
 
